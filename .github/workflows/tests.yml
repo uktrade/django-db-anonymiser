@@ -12,7 +12,7 @@ jobs:
     services:
       postgres:
         # postgres 12
-        image: postgres@sha256:2f2a8c2a7d10862e7fba2602e304523554f9df8244c632dafe2628ccb398fb5c
+        image: postgres@sha256:834a046089d76edd1d2e81c4741f3ad5d1853646ededc86c2708936aad31c1ed
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: password
