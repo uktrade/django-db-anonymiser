@@ -41,11 +41,14 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libpq-dev
 
+      - name: Install Poetry
+        run: |
+          pip install poetry
+
       - name: Install dependencies
         run: |
-          pip install --upgrade pip
-          pip install -r requirements.txt
+          poetry install --with test
 
       - name: Run tests
         run: |
-          pytest --ignore=database_sanitizer --ignore=db_anonymiser
+          poetry run pytest --ignore=database_sanitizer --ignore=db_anonymiser
