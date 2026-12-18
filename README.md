@@ -33,6 +33,8 @@ because it is unmaintained.
     - `DB_ANONYMISER_AWS_STORAGE_BUCKET_NAME` - AWS bucket name for the S3 bucket to upload dumps to
     - `DB_ANONYMISER_DUMP_FILE_NAME` - Name for dumped DB file
     - `DB_ANONYMISER_AWS_STORAGE_KEY` - optional, key under which file will be stored in AWS S3 bucket
+- Ensure that your `postgresql-client` version matches your database version, to avoid mismatch errors running `pg_dump`. If you still encounter version mismatches, you can add a .psql-version file to your main repository containing the required version number (e.g. 17) to enforce it.
+
 
 ## Running tests
 
