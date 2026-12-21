@@ -1,1 +1,4 @@
-@uktrade/lite-admins @uktrade/prompt-payments-admins
+# Require YOUR team review for all changes
+# Make sure the team slug (@uktrade/yourteam such as @uktrade/webops) matches an actual team in the uktrade org.
+
+*   @uktrade/lite-admins @uktrade/prompt-payments-admins
